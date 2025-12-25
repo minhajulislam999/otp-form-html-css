@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f2f5;
+}
+
+.otpForm{
+    background: #fff;
+    padding:  40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    width: 350px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    display: flex;
+    position: relative;
+
+
+
+
+
+}
+
+.otp-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.otpInput{
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    font-size: 24px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+
+}
+
+.otpInput:focus{
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+#verifyBtn{
+    padding: 10px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+
+}
+
+#verifyBtn:hover{
+    background: #0056b3;
+}
+
+#resendBtn{
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+
+}
+
+#exiBtn{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #999;
+
+}
